@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="C__USERS_BASKO_SQLBASES_PROVISORBASE_MDFConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="C__USERS_BASKO_SQLBASES_PROVISORBASE_MDFConnectionString (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.C__USERS_BASKO_SQLBASES_PROVISORBASE_MDFConnectionString.ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="TableDocTableAdapter" GeneratorDataComponentClassName="TableDocTableAdapter" Name="TableDoc" UserDataComponentName="TableDocTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="C__USERS_BASKO_SQLBASES_PROVISORBASE_MDFConnectionString (Web.config)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="false" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT        TableDoc.Id, TableDoc.DataDoc, TableDoc.NomerDoc, Kontragent, Kontragent.Naimenovanie AS KontragentName, TableDoc.uid
+FROM            TableDoc LEFT OUTER JOIN
+                         Kontragent ON Kontragent.Id = TableDoc.Kontragent</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="Id" DataSetColumn="Id" />
+              <Mapping SourceColumn="DataDoc" DataSetColumn="DataDoc" />
+              <Mapping SourceColumn="NomerDoc" DataSetColumn="NomerDoc" />
+              <Mapping SourceColumn="KontragentName" DataSetColumn="KontragentName" />
+              <Mapping SourceColumn="uid" DataSetColumn="uid" />
+              <Mapping SourceColumn="Kontragent" DataSetColumn="Kontragent" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet1" msprop:Generator_UserDSName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="TableDoc" msprop:Generator_TableClassName="TableDocDataTable" msprop:Generator_TableVarName="tableTableDoc" msprop:Generator_TablePropName="TableDoc" msprop:Generator_RowDeletingName="TableDocRowDeleting" msprop:Generator_RowChangingName="TableDocRowChanging" msprop:Generator_RowEvHandlerName="TableDocRowChangeEventHandler" msprop:Generator_RowDeletedName="TableDocRowDeleted" msprop:Generator_UserTableName="TableDoc" msprop:Generator_RowChangedName="TableDocRowChanged" msprop:Generator_RowEvArgName="TableDocRowChangeEvent" msprop:Generator_RowClassName="TableDocRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" />
+              <xs:element name="DataDoc" msprop:Generator_ColumnVarNameInTable="columnDataDoc" msprop:Generator_ColumnPropNameInRow="DataDoc" msprop:Generator_ColumnPropNameInTable="DataDocColumn" msprop:Generator_UserColumnName="DataDoc" type="xs:dateTime" />
+              <xs:element name="NomerDoc" msprop:Generator_ColumnVarNameInTable="columnNomerDoc" msprop:Generator_ColumnPropNameInRow="NomerDoc" msprop:Generator_ColumnPropNameInTable="NomerDocColumn" msprop:Generator_UserColumnName="NomerDoc">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="10" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="KontragentName" msprop:Generator_ColumnVarNameInTable="columnKontragentName" msprop:Generator_ColumnPropNameInRow="KontragentName" msprop:Generator_ColumnPropNameInTable="KontragentNameColumn" msprop:Generator_UserColumnName="KontragentName" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="30" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="uid" msprop:Generator_ColumnVarNameInTable="columnuid" msprop:Generator_ColumnPropNameInRow="uid" msprop:Generator_ColumnPropNameInTable="uidColumn" msprop:Generator_UserColumnName="uid" type="xs:int" />
+              <xs:element name="Kontragent" msprop:Generator_ColumnVarNameInTable="columnKontragent" msprop:Generator_ColumnPropNameInRow="Kontragent" msprop:Generator_ColumnPropNameInTable="KontragentColumn" msprop:Generator_UserColumnName="Kontragent" type="xs:int" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:TableDoc" />
+      <xs:field xpath="mstns:Id" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>
